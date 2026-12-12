@@ -1,0 +1,41 @@
+import matplotlib.pyplot as plt
+
+def display_line(x, y):
+
+    plt.xlabel("x values")
+    plt.ylabel("y values")
+    plt.title("Line Plot")
+
+    plt.plot(x, y)
+    plt.show()
+
+def run_task1():
+    x_values = [1, 2, 3, 4, 5]
+    y_values = [1, 4, 9, 16, 25]
+
+    display_line(x_values, y_values)
+
+
+run_task1()
+
+x_values = [1, 2, 3, 4, 5]
+y_values = [1, 4, 9, 16, 25]
+
+# marker styles can be specified using single characters
+# these include o for circles, s for squares, ^ for triangle up, v for triangle down
+
+plt.plot(x, y, 'o')   # will display circle markers
+plt.plot(x, y, 's')   # will display square markers
+
+# similarly, we can control the line styles
+# these include - for solid lines, -- for dashed lines, -. for dash-dot lines, : for dotted lines
+
+plt.plot(x, y, 'o-')  # will display circle markers with a solid line
+plt.plot(x, y, 'o--') # will display circle markers with a dashed line
+plt.plot(x, y, 'o:')  # will display circle markers with a dotted line
+
+# colors can be specified using single characters where r is red, b is blue, g is green, etc.
+# supported colours include red, blue, green, cyan, magenta, yellow, black and white.
+
+plt.plot(x, y, 'yo')   # will display yellow markers
+plt.plot(x, y, 'ro--') # will display a red dashed line
