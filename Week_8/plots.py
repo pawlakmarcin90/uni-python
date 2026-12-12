@@ -16,9 +16,9 @@ def run_task1():
     display_line(x_values, y_values)
 
 
-run_task1()
 
-x_values = [1, 2, 3, 4, 5]
+
+""" x_values = [1, 2, 3, 4, 5]
 y_values = [1, 4, 9, 16, 25]
 
 # marker styles can be specified using single characters
@@ -38,4 +38,29 @@ plt.plot(x, y, 'o:')  # will display circle markers with a dotted line
 # supported colours include red, blue, green, cyan, magenta, yellow, black and white.
 
 plt.plot(x, y, 'yo')   # will display yellow markers
-plt.plot(x, y, 'ro--') # will display a red dashed line
+plt.plot(x, y, 'ro--') # will display a red dashed line """
+
+def small():
+    x = [3, 3, 4, 4, 3]
+    y = [3, 4, 4, 3, 3]
+
+    plt.plot(x, y, 'ro:')
+
+def medium():
+    x = [2, 2, 5, 5, 2]
+    y = [2, 5, 5, 2, 2]
+
+    plt.plot(x, y, 'gs--')
+
+def large():
+    x = [1, 1, 6, 6, 1]
+    y = [1, 6, 6, 1, 1]
+
+    plt.plot(x, y, 'bp-')
+
+def run_task2():
+    small()
+    medium()
+    large()
+    plt.show()
+
